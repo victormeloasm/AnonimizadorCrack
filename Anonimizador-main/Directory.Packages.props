@@ -1,0 +1,38 @@
+<Project>
+
+  <!-- Central Package Management: as versões ficam só aqui; os .csproj declaram o pacote sem versão. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <!-- Ferramentas de build (não viram dependência do pacote) -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0" />
+  </ItemGroup>
+
+  <!-- Testes -->
+  <ItemGroup>
+    <PackageVersion Include="xunit.v3" Version="4.0.2" />
+    <!-- CsCheck 5 só suporta net10+; a linha 4.x ainda roda em net8.0, alvo da lib. -->
+    <PackageVersion Include="CsCheck" Version="4.9.1" />
+    <!-- Só nos testes: implementação de referência do FF1 para o teste diferencial. Não entra no pacote. -->
+    <PackageVersion Include="BouncyCastle.Cryptography" Version="2.6.2" />
+  </ItemGroup>
+
+  <!-- Testes de integração: provedores ADO.NET reais e os contêineres dos bancos. Não entram no pacote. -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <!-- Dependência do SqlClient 8.0.0, que pede a 10.0.15, com vulnerabilidade conhecida (GHSA-jhxf-6qff-p2jg). -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+    <PackageVersion Include="Testcontainers.MsSql" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
+  </ItemGroup>
+
+  <!-- Benchmarks -->
+  <ItemGroup>
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
+  </ItemGroup>
+
+</Project>
