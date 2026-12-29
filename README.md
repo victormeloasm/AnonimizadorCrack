@@ -1,0 +1,2 @@
+# AnonimizadorCrack
+Anonimizador avaliação diferencial
