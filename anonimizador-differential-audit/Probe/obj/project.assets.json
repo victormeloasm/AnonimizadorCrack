@@ -1,0 +1,110 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Anonimizador/0.1.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Anonimizador.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Anonimizador.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Anonimizador/0.1.0": {
+      "type": "project",
+      "path": "../../Anonimizador-main/src/Anonimizador/Anonimizador.csproj",
+      "msbuildProject": "../../Anonimizador-main/src/Anonimizador/Anonimizador.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Anonimizador >= 0.1.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/victor/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/victor/vitral/Frostbell-Linux-x86_64/Frostbell/anonimizador-differential-audit/Probe/Probe.csproj",
+      "projectName": "Probe",
+      "projectPath": "/home/victor/vitral/Frostbell-Linux-x86_64/Frostbell/anonimizador-differential-audit/Probe/Probe.csproj",
+      "packagesPath": "/home/victor/.nuget/packages/",
+      "outputPath": "/home/victor/vitral/Frostbell-Linux-x86_64/Frostbell/anonimizador-differential-audit/Probe/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/victor/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "/usr/lib/dotnet/library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/victor/vitral/Frostbell-Linux-x86_64/Frostbell/Anonimizador-main/src/Anonimizador/Anonimizador.csproj": {
+              "projectPath": "/home/victor/vitral/Frostbell-Linux-x86_64/Frostbell/Anonimizador-main/src/Anonimizador/Anonimizador.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.linux-x64",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
