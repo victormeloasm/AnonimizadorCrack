@@ -208,14 +208,6 @@ O impacto em um ambiente real depende do esquema, provedor, regras explícitas, 
 - Restringir o acesso do agente de IA a uma camada de dados previamente sanitizados e consultas autorizadas.
 - Manter segredos e dados reais fora dos testes; reexecutar a auditoria após alterações na política.
 
-## Limitações
-
-- Esta análise não demonstra uma quebra do FF1, do AES-256 ou do HKDF.
-- Não foi efetuada recuperação de CPFs reais, associação de identidades ou busca de chaves secretas.
-- A ausência de colisões, pontos fixos e inconsistências em uma amostra não estabelece a ausência global desses fenômenos.
-- Não foram auditados exaustivamente todos os provedores SQL, formatos, tipos de dados ou combinações de regras.
-- A avaliação estatística é descritiva e não constitui uma prova formal.
-
 ## Créditos e licença
 
 A biblioteca original **Anonimizador** é de Eduardo Fritsch Silva e está disponível em [Grogww/Anonimizador](https://github.com/Grogww/Anonimizador), sob a Apache License 2.0. O código original incluído neste repositório corresponde ao snapshot `f26909570340695a3cf4fdf9f3346b3dfca9c438`. Os arquivos [LICENSE](Anonimizador-main/LICENSE) e [NOTICE](Anonimizador-main/NOTICE) originais foram preservados.
